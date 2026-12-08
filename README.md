@@ -1,3 +1,38 @@
+# E-commerce Business Intelligence
+
+Portfolio extension of the original MIT-licensed sales dashboard, using synthetic order and advertising data.
+
+## New features
+- Executive KPIs, date/category/country filters, monthly revenue and top products.
+- RFM customer segmentation based on delivered orders.
+- Three-month moving-average forecast with rolling one-step MAE.
+- SQLite reports with visible SQL and downloadable CSV results.
+- Marketing spend and blended revenue-to-spend ratio, including spend with zero sales.
+- CSV exports and automated smoke tests.
+
+## Run
+Python 3.11 or 3.12 recommended.
+
+```bash
+git clone https://github.com/utkarshhushe/ecommerce-sales-analytics.git
+cd ecommerce-sales-analytics
+python -m pip install -r requirements.txt
+streamlit run app.py
+python -m pytest
+```
+
+The new app reads the raw CSV files directly and reuses upstream cleaning helpers. The original Excel dashboard is retained.
+
+## Definitions and limitations
+Revenue is quantity times unit price after discount, restricted to delivered orders for the new KPIs. No cost-of-goods data is provided, so profit cannot be calculated. Marketing ratios are blended, not attributed ROAS; country filters do not apply to marketing. RFM segments are relative heuristics. Forecasts are simple baselines, not validated production forecasts. All data is synthetic. Upstream figures and screenshots below describe the original dashboard, not the new app.
+
+## Attribution
+Original project: [MashhudFarah/ecommerce-sales-analytics](https://github.com/MashhudFarah/ecommerce-sales-analytics). MIT license and original copyright retained. Extensions developed with AI assistance.
+
+---
+
+## Original upstream documentation
+
 # E-commerce Sales & Ad Spend Dashboard
 
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
