@@ -1,5 +1,7 @@
 # E-commerce Business Intelligence
 
+**Portfolio developer / contributor: Utkarsh Hushe** — AI-assisted extensions to the upstream project; original authorship and license retained.
+
 Portfolio extension of the original MIT-licensed sales dashboard, using synthetic order and advertising data.
 
 ## New features
