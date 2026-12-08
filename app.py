@@ -5,6 +5,7 @@ from bi import load_orders, rfm, forecast, sql_report, marketing, QUERIES
 
 st.set_page_config(page_title="Ecommerce Business Intelligence", page_icon="📊", layout="wide")
 st.title("E-commerce Business Intelligence")
+st.caption("Portfolio contributor: Utkarsh Hushe | AI-assisted extension")
 st.caption("Synthetic sales data | Executive analytics and decision support")
 df = st.cache_data(load_orders)()
 start, end = df.Order_Date.min().date(), df.Order_Date.max().date()
